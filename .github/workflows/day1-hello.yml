@@ -19,4 +19,3 @@ jobs:
           echo "Pipeline triggered successfully!"
           echo "Running on OS: $(uname -s)"
           ls -la
-  exit 1
