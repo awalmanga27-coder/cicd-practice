@@ -1,0 +1,21 @@
+name: Day 1 - Hello CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository code
+        uses: actions/checkout@v4
+
+      - name: Print environment info
+        run: |
+          echo "Pipeline triggered successfully!"
+          echo "Running on OS: $(uname -s)"
+          ls -la
